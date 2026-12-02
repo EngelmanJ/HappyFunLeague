@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "throughWeek": 11,
+  "throughWeek": 12,
   "teams": [
     {
       "id": "1",
@@ -645,13 +645,67 @@
       "as": 75,
       "bs": 81,
       "winner": "7"
+    },
+    {
+      "season": 2026,
+      "week": 12,
+      "a": "1",
+      "b": "2",
+      "as": 85,
+      "bs": 134,
+      "winner": "2"
+    },
+    {
+      "season": 2026,
+      "week": 12,
+      "a": "10",
+      "b": "12",
+      "as": 125,
+      "bs": 107,
+      "winner": "10"
+    },
+    {
+      "season": 2026,
+      "week": 12,
+      "a": "4",
+      "b": "6",
+      "as": 99,
+      "bs": 71,
+      "winner": "4"
+    },
+    {
+      "season": 2026,
+      "week": 12,
+      "a": "7",
+      "b": "8",
+      "as": 62,
+      "bs": 84,
+      "winner": "8"
+    },
+    {
+      "season": 2026,
+      "week": 12,
+      "a": "5",
+      "b": "9",
+      "as": 90,
+      "bs": 131,
+      "winner": "9"
+    },
+    {
+      "season": 2026,
+      "week": 12,
+      "a": "11",
+      "b": "3",
+      "as": 46,
+      "bs": 115,
+      "winner": "3"
     }
   ],
   "espn": {
     "season": 2026,
-    "throughWeek": 11,
+    "throughWeek": 12,
     "source": "ESPN",
-    "fetchedAt": "2026-11-25T02:14:50.700050+00:00",
+    "fetchedAt": "2026-12-01T23:41:01.759580+00:00",
     "playoffTeamCount": 4,
     "seedRule": "INTRA_DIVISION_RECORD",
     "regularSeasonWeeks": 14,
@@ -669,19 +723,19 @@
     "reseed": false,
     "teams": [
       {
-        "id": "1",
+        "id": "10",
         "seed": 1,
         "divisionId": "1",
         "division": "Shibas",
         "wins": 8,
-        "losses": 3,
+        "losses": 4,
         "ties": 0,
-        "pf": 1156,
-        "pa": 882,
-        "pct": 0.7272727272727273,
+        "pf": 1234,
+        "pa": 1094,
+        "pct": 0.6666666666666666,
         "gamesBack": 0,
         "divisionRecord": [
-          2,
+          3,
           1,
           0
         ],
@@ -692,15 +746,15 @@
         ],
         "awayRecord": [
           3,
-          2,
+          3,
           0
         ],
         "streak": {
           "type": "WIN",
-          "length": 2
+          "length": 5
         },
-        "moves": 3,
-        "playoffPct": 0.8095,
+        "moves": 11,
+        "playoffPct": 0.76125,
         "clinch": "UNKNOWN"
       },
       {
@@ -708,15 +762,15 @@
         "seed": 2,
         "divisionId": "0",
         "division": "Pandas",
-        "wins": 6,
+        "wins": 7,
         "losses": 5,
         "ties": 0,
-        "pf": 1081,
-        "pa": 1019,
-        "pct": 0.5454545454545454,
+        "pf": 1212,
+        "pa": 1109,
+        "pct": 0.5833333333333334,
         "gamesBack": 0,
         "divisionRecord": [
-          2,
+          3,
           1,
           0
         ],
@@ -726,207 +780,32 @@
           0
         ],
         "awayRecord": [
-          4,
+          5,
           2,
           0
         ],
         "streak": {
           "type": "WIN",
-          "length": 2
+          "length": 3
         },
         "moves": 8,
-        "playoffPct": 0.47125,
-        "clinch": "UNKNOWN"
-      },
-      {
-        "id": "6",
-        "seed": 3,
-        "divisionId": "2",
-        "division": "Unicorns",
-        "wins": 6,
-        "losses": 5,
-        "ties": 0,
-        "pf": 1078,
-        "pa": 1005,
-        "pct": 0.5454545454545454,
-        "gamesBack": 0,
-        "divisionRecord": [
-          2,
-          1,
-          0
-        ],
-        "homeRecord": [
-          2,
-          3,
-          0
-        ],
-        "awayRecord": [
-          4,
-          2,
-          0
-        ],
-        "streak": {
-          "type": "LOSS",
-          "length": 2
-        },
-        "moves": 18,
-        "playoffPct": 0.54425,
-        "clinch": "UNKNOWN"
-      },
-      {
-        "id": "10",
-        "seed": 4,
-        "divisionId": "1",
-        "division": "Shibas",
-        "wins": 7,
-        "losses": 4,
-        "ties": 0,
-        "pf": 1109,
-        "pa": 987,
-        "pct": 0.6363636363636364,
-        "gamesBack": 0,
-        "divisionRecord": [
-          2,
-          1,
-          0
-        ],
-        "homeRecord": [
-          4,
-          1,
-          0
-        ],
-        "awayRecord": [
-          3,
-          3,
-          0
-        ],
-        "streak": {
-          "type": "WIN",
-          "length": 4
-        },
-        "moves": 11,
-        "playoffPct": 0.5525,
-        "clinch": "UNKNOWN"
-      },
-      {
-        "id": "2",
-        "seed": 5,
-        "divisionId": "1",
-        "division": "Shibas",
-        "wins": 7,
-        "losses": 4,
-        "ties": 0,
-        "pf": 1024,
-        "pa": 959,
-        "pct": 0.6363636363636364,
-        "gamesBack": 0,
-        "divisionRecord": [
-          2,
-          1,
-          0
-        ],
-        "homeRecord": [
-          4,
-          1,
-          0
-        ],
-        "awayRecord": [
-          3,
-          3,
-          0
-        ],
-        "streak": {
-          "type": "LOSS",
-          "length": 1
-        },
-        "moves": 10,
-        "playoffPct": 0.445,
-        "clinch": "UNKNOWN"
-      },
-      {
-        "id": "5",
-        "seed": 6,
-        "divisionId": "0",
-        "division": "Pandas",
-        "wins": 6,
-        "losses": 5,
-        "ties": 0,
-        "pf": 984,
-        "pa": 891,
-        "pct": 0.5454545454545454,
-        "gamesBack": 0,
-        "divisionRecord": [
-          2,
-          1,
-          0
-        ],
-        "homeRecord": [
-          5,
-          1,
-          0
-        ],
-        "awayRecord": [
-          1,
-          4,
-          0
-        ],
-        "streak": {
-          "type": "LOSS",
-          "length": 1
-        },
-        "moves": 16,
-        "playoffPct": 0.383,
-        "clinch": "UNKNOWN"
-      },
-      {
-        "id": "11",
-        "seed": 7,
-        "divisionId": "0",
-        "division": "Pandas",
-        "wins": 6,
-        "losses": 5,
-        "ties": 0,
-        "pf": 983,
-        "pa": 1006,
-        "pct": 0.5454545454545454,
-        "gamesBack": 0,
-        "divisionRecord": [
-          2,
-          1,
-          0
-        ],
-        "homeRecord": [
-          3,
-          2,
-          0
-        ],
-        "awayRecord": [
-          3,
-          3,
-          0
-        ],
-        "streak": {
-          "type": "LOSS",
-          "length": 2
-        },
-        "moves": 10,
-        "playoffPct": 0.32975,
+        "playoffPct": 0.7575,
         "clinch": "UNKNOWN"
       },
       {
         "id": "8",
-        "seed": 8,
+        "seed": 3,
         "divisionId": "2",
         "division": "Unicorns",
-        "wins": 5,
+        "wins": 6,
         "losses": 6,
         "ties": 0,
-        "pf": 1003,
-        "pa": 1075,
-        "pct": 0.45454545454545453,
+        "pf": 1087,
+        "pa": 1137,
+        "pct": 0.5,
         "gamesBack": 0,
         "divisionRecord": [
-          2,
+          3,
           1,
           0
         ],
@@ -936,72 +815,212 @@
           0
         ],
         "awayRecord": [
-          1,
+          2,
           4,
           0
         ],
         "streak": {
           "type": "WIN",
-          "length": 1
+          "length": 2
         },
         "moves": 9,
-        "playoffPct": 0.34225,
+        "playoffPct": 0.58875,
         "clinch": "UNKNOWN"
       },
       {
-        "id": "7",
-        "seed": 9,
-        "divisionId": "2",
-        "division": "Unicorns",
-        "wins": 5,
-        "losses": 6,
+        "id": "2",
+        "seed": 4,
+        "divisionId": "1",
+        "division": "Shibas",
+        "wins": 8,
+        "losses": 4,
         "ties": 0,
-        "pf": 840,
-        "pa": 1050,
-        "pct": 0.45454545454545453,
-        "gamesBack": 1,
+        "pf": 1158,
+        "pa": 1044,
+        "pct": 0.6666666666666666,
+        "gamesBack": 0,
         "divisionRecord": [
+          3,
           1,
-          2,
           0
         ],
         "homeRecord": [
-          1,
           4,
+          1,
           0
         ],
         "awayRecord": [
           4,
-          2,
+          3,
           0
         ],
         "streak": {
           "type": "WIN",
           "length": 1
         },
-        "moves": 21,
-        "playoffPct": 0.05075,
+        "moves": 10,
+        "playoffPct": 0.7055,
+        "clinch": "UNKNOWN"
+      },
+      {
+        "id": "1",
+        "seed": 5,
+        "divisionId": "1",
+        "division": "Shibas",
+        "wins": 8,
+        "losses": 4,
+        "ties": 0,
+        "pf": 1241,
+        "pa": 1016,
+        "pct": 0.6666666666666666,
+        "gamesBack": 1,
+        "divisionRecord": [
+          2,
+          2,
+          0
+        ],
+        "homeRecord": [
+          5,
+          2,
+          0
+        ],
+        "awayRecord": [
+          3,
+          2,
+          0
+        ],
+        "streak": {
+          "type": "LOSS",
+          "length": 1
+        },
+        "moves": 3,
+        "playoffPct": 0.5075,
+        "clinch": "UNKNOWN"
+      },
+      {
+        "id": "6",
+        "seed": 6,
+        "divisionId": "2",
+        "division": "Unicorns",
+        "wins": 6,
+        "losses": 6,
+        "ties": 0,
+        "pf": 1149,
+        "pa": 1104,
+        "pct": 0.5,
+        "gamesBack": 1,
+        "divisionRecord": [
+          2,
+          2,
+          0
+        ],
+        "homeRecord": [
+          2,
+          3,
+          0
+        ],
+        "awayRecord": [
+          4,
+          3,
+          0
+        ],
+        "streak": {
+          "type": "LOSS",
+          "length": 3
+        },
+        "moves": 19,
+        "playoffPct": 0.307,
+        "clinch": "UNKNOWN"
+      },
+      {
+        "id": "5",
+        "seed": 7,
+        "divisionId": "0",
+        "division": "Pandas",
+        "wins": 6,
+        "losses": 6,
+        "ties": 0,
+        "pf": 1074,
+        "pa": 1022,
+        "pct": 0.5,
+        "gamesBack": 1,
+        "divisionRecord": [
+          2,
+          2,
+          0
+        ],
+        "homeRecord": [
+          5,
+          2,
+          0
+        ],
+        "awayRecord": [
+          1,
+          4,
+          0
+        ],
+        "streak": {
+          "type": "LOSS",
+          "length": 2
+        },
+        "moves": 17,
+        "playoffPct": 0.079,
+        "clinch": "UNKNOWN"
+      },
+      {
+        "id": "11",
+        "seed": 8,
+        "divisionId": "0",
+        "division": "Pandas",
+        "wins": 6,
+        "losses": 6,
+        "ties": 0,
+        "pf": 1029,
+        "pa": 1121,
+        "pct": 0.5,
+        "gamesBack": 1,
+        "divisionRecord": [
+          2,
+          2,
+          0
+        ],
+        "homeRecord": [
+          3,
+          3,
+          0
+        ],
+        "awayRecord": [
+          3,
+          3,
+          0
+        ],
+        "streak": {
+          "type": "LOSS",
+          "length": 3
+        },
+        "moves": 11,
+        "playoffPct": 0.18925,
         "clinch": "UNKNOWN"
       },
       {
         "id": "4",
-        "seed": 10,
+        "seed": 9,
         "divisionId": "2",
         "division": "Unicorns",
-        "wins": 4,
+        "wins": 5,
         "losses": 7,
         "ties": 0,
-        "pf": 899,
-        "pa": 975,
-        "pct": 0.36363636363636365,
+        "pf": 998,
+        "pa": 1046,
+        "pct": 0.4166666666666667,
         "gamesBack": 1,
         "divisionRecord": [
-          1,
+          2,
           2,
           0
         ],
         "homeRecord": [
-          4,
+          5,
           2,
           0
         ],
@@ -1012,10 +1031,45 @@
         ],
         "streak": {
           "type": "WIN",
+          "length": 2
+        },
+        "moves": 14,
+        "playoffPct": 0.10275,
+        "clinch": "UNKNOWN"
+      },
+      {
+        "id": "7",
+        "seed": 10,
+        "divisionId": "2",
+        "division": "Unicorns",
+        "wins": 5,
+        "losses": 7,
+        "ties": 0,
+        "pf": 902,
+        "pa": 1134,
+        "pct": 0.4166666666666667,
+        "gamesBack": 2,
+        "divisionRecord": [
+          1,
+          3,
+          0
+        ],
+        "homeRecord": [
+          1,
+          5,
+          0
+        ],
+        "awayRecord": [
+          4,
+          2,
+          0
+        ],
+        "streak": {
+          "type": "LOSS",
           "length": 1
         },
-        "moves": 13,
-        "playoffPct": 0.07175,
+        "moves": 22,
+        "playoffPct": 0.0015,
         "clinch": "UNKNOWN"
       },
       {
@@ -1024,15 +1078,15 @@
         "divisionId": "1",
         "division": "Shibas",
         "wins": 4,
-        "losses": 7,
+        "losses": 8,
         "ties": 0,
-        "pf": 907,
-        "pa": 995,
-        "pct": 0.36363636363636365,
-        "gamesBack": 2,
+        "pf": 1014,
+        "pa": 1120,
+        "pct": 0.3333333333333333,
+        "gamesBack": 3,
         "divisionRecord": [
           0,
-          3,
+          4,
           0
         ],
         "homeRecord": [
@@ -1042,31 +1096,31 @@
         ],
         "awayRecord": [
           2,
-          4,
+          5,
           0
         ],
         "streak": {
           "type": "LOSS",
-          "length": 1
+          "length": 2
         },
         "moves": 4,
-        "playoffPct": 0.001,
-        "clinch": "UNKNOWN"
+        "playoffPct": 0,
+        "clinch": "ELIMINATED"
       },
       {
         "id": "3",
         "seed": 12,
         "divisionId": "0",
         "division": "Pandas",
-        "wins": 2,
+        "wins": 3,
         "losses": 9,
         "ties": 0,
-        "pf": 743,
-        "pa": 963,
-        "pct": 0.18181818181818182,
+        "pf": 858,
+        "pa": 1009,
+        "pct": 0.25,
         "gamesBack": 2,
         "divisionRecord": [
-          0,
+          1,
           3,
           0
         ],
@@ -1076,13 +1130,13 @@
           0
         ],
         "awayRecord": [
-          0,
+          1,
           4,
           0
         ],
         "streak": {
-          "type": "LOSS",
-          "length": 3
+          "type": "WIN",
+          "length": 1
         },
         "moves": 12,
         "playoffPct": 0,
