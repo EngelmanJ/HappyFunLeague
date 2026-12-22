@@ -2,6 +2,13 @@
   "weeks": [
     {
       "year": 2026,
+      "week": 15,
+      "title": "Week 15, 2026 \u2014 Playoff halftime",
+      "summary": "data/weekly/2026/week_15/summary.html",
+      "stats": "data/weekly/2026/week_15/stats.json"
+    },
+    {
+      "year": 2026,
       "week": 14,
       "title": "Week 14, 2026",
       "summary": "data/weekly/2026/week_14/summary.html",
